@@ -211,3 +211,9 @@ MIT License - see [LICENSE](LICENSE) for details
 **Built with ❤️ by [AiToMoney Team](https://github.com/aitomoney)**
 
 *© 2026 AiToMoney Team | OpenClaw HarmonyOS Project*
+
+## 🔗 Related Projects
+
+- [GEO Toolkit](https://github.com/sunecom/geo-toolkit) - AI Search Engine Optimization Toolkit with multi-language support
+- [GEO Website](https://geo.aitomoney.online) - Live GEO ToolKit demo
+
