@@ -1,0 +1,26 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "bailian/qwen3.6-plus"
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "port": 18789,
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "allowInsecureAuth": true
+    }
+  },
+  "channels": {
+    "qqbot": {
+      "enabled": false
+    }
+  },
+  "skills": {
+    "source": "auto"
+  }
+}
